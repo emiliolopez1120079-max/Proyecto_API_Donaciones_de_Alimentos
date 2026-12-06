@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\emilio\\Desktop\\Proyecto_Donacione_Alimentos\\Donaciones_Alimentos\\Donaciones_Alimentos.csproj": {}
+    "C:\\Users\\Usuario\\Desktop\\POOtrabajo\\Proyecto_API_Donaciones_de_Alimentos_Completo\\Proyecto_API_Donaciones_de_Alimentos_Completo\\Donaciones_Alimentos\\Donaciones_Alimentos.csproj": {}
   },
   "projects": {
-    "C:\\Users\\emilio\\Desktop\\Proyecto_Donacione_Alimentos\\Donaciones_Alimentos\\Donaciones_Alimentos.csproj": {
+    "C:\\Users\\Usuario\\Desktop\\POOtrabajo\\Proyecto_API_Donaciones_de_Alimentos_Completo\\Proyecto_API_Donaciones_de_Alimentos_Completo\\Donaciones_Alimentos\\Donaciones_Alimentos.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\emilio\\Desktop\\Proyecto_Donacione_Alimentos\\Donaciones_Alimentos\\Donaciones_Alimentos.csproj",
+        "projectUniqueName": "C:\\Users\\Usuario\\Desktop\\POOtrabajo\\Proyecto_API_Donaciones_de_Alimentos_Completo\\Proyecto_API_Donaciones_de_Alimentos_Completo\\Donaciones_Alimentos\\Donaciones_Alimentos.csproj",
         "projectName": "Donaciones_Alimentos",
-        "projectPath": "C:\\Users\\emilio\\Desktop\\Proyecto_Donacione_Alimentos\\Donaciones_Alimentos\\Donaciones_Alimentos.csproj",
-        "packagesPath": "C:\\Users\\emilio\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\emilio\\Desktop\\Proyecto_Donacione_Alimentos\\Donaciones_Alimentos\\obj\\",
+        "projectPath": "C:\\Users\\Usuario\\Desktop\\POOtrabajo\\Proyecto_API_Donaciones_de_Alimentos_Completo\\Proyecto_API_Donaciones_de_Alimentos_Completo\\Donaciones_Alimentos\\Donaciones_Alimentos.csproj",
+        "packagesPath": "C:\\Users\\Usuario\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Usuario\\Desktop\\POOtrabajo\\Proyecto_API_Donaciones_de_Alimentos_Completo\\Proyecto_API_Donaciones_de_Alimentos_Completo\\Donaciones_Alimentos\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\emilio\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\Usuario\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -61,6 +61,10 @@
             "Microsoft.EntityFrameworkCore.Sqlite": {
               "target": "Package",
               "version": "[10.0.15, )"
+            },
+            "Scalar.AspNetCore": {
+              "target": "Package",
+              "version": "[2.16.16, )"
             }
           },
           "imports": [

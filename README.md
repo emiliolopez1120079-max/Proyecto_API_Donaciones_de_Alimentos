@@ -1,5 +1,5 @@
 PROYECTO UNIDAD III PROGRAMACION ORIENTADA A OBJETOS 
 
 Emilio Lopez
-Zahir Perdomo 
+Hector Garcia
 Dulce Alejandra

@@ -581,6 +581,22 @@
           }
         }
       },
+      "Scalar.AspNetCore/2.16.16": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/Scalar.AspNetCore.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Scalar.AspNetCore.dll": {
+            "related": ".xml"
+          }
+        },
+        "frameworkReferences": [
+          "Microsoft.AspNetCore.App"
+        ]
+      },
       "SQLitePCLRaw.bundle_e_sqlite3/2.1.13": {
         "type": "package",
         "dependencies": {
@@ -2213,6 +2229,25 @@
         "packageIcon.png"
       ]
     },
+    "Scalar.AspNetCore/2.16.16": {
+      "sha512": "Ax0e0bIh+Upf92k1+pTBUom3e/kbpu20qsrDYmmS1NM721Eq2xF8c789x6IbiNrvW8WwySRzPv/icYYhb6idSg==",
+      "type": "package",
+      "path": "scalar.aspnetcore/2.16.16",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "icon.png",
+        "lib/net10.0/Scalar.AspNetCore.dll",
+        "lib/net10.0/Scalar.AspNetCore.xml",
+        "lib/net8.0/Scalar.AspNetCore.dll",
+        "lib/net8.0/Scalar.AspNetCore.xml",
+        "lib/net9.0/Scalar.AspNetCore.dll",
+        "lib/net9.0/Scalar.AspNetCore.xml",
+        "scalar.aspnetcore.2.16.16.nupkg.sha512",
+        "scalar.aspnetcore.nuspec"
+      ]
+    },
     "SQLitePCLRaw.bundle_e_sqlite3/2.1.13": {
       "sha512": "NlDixlC7uHmo+ojXRgkNvN0tQtVGpLDZ3x2OpgNj+G07VHh5cXSszFDrAiC4BpUiPwkcaeuQkMV9WQ123xVtmQ==",
       "type": "package",
@@ -2492,23 +2527,24 @@
       "Microsoft.AspNetCore.Identity.EntityFrameworkCore >= 10.0.15",
       "Microsoft.AspNetCore.OpenApi >= 10.0.15",
       "Microsoft.EntityFrameworkCore.Design >= 10.0.15",
-      "Microsoft.EntityFrameworkCore.Sqlite >= 10.0.15"
+      "Microsoft.EntityFrameworkCore.Sqlite >= 10.0.15",
+      "Scalar.AspNetCore >= 2.16.16"
     ]
   },
   "packageFolders": {
-    "C:\\Users\\emilio\\.nuget\\packages\\": {}
+    "C:\\Users\\Usuario\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\emilio\\Desktop\\Proyecto_Donacione_Alimentos\\Donaciones_Alimentos\\Donaciones_Alimentos.csproj",
+      "projectUniqueName": "C:\\Users\\Usuario\\Desktop\\POOtrabajo\\Proyecto_API_Donaciones_de_Alimentos_Completo\\Proyecto_API_Donaciones_de_Alimentos_Completo\\Donaciones_Alimentos\\Donaciones_Alimentos.csproj",
       "projectName": "Donaciones_Alimentos",
-      "projectPath": "C:\\Users\\emilio\\Desktop\\Proyecto_Donacione_Alimentos\\Donaciones_Alimentos\\Donaciones_Alimentos.csproj",
-      "packagesPath": "C:\\Users\\emilio\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\emilio\\Desktop\\Proyecto_Donacione_Alimentos\\Donaciones_Alimentos\\obj\\",
+      "projectPath": "C:\\Users\\Usuario\\Desktop\\POOtrabajo\\Proyecto_API_Donaciones_de_Alimentos_Completo\\Proyecto_API_Donaciones_de_Alimentos_Completo\\Donaciones_Alimentos\\Donaciones_Alimentos.csproj",
+      "packagesPath": "C:\\Users\\Usuario\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Usuario\\Desktop\\POOtrabajo\\Proyecto_API_Donaciones_de_Alimentos_Completo\\Proyecto_API_Donaciones_de_Alimentos_Completo\\Donaciones_Alimentos\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\emilio\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\Usuario\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
@@ -2555,6 +2591,10 @@
           "Microsoft.EntityFrameworkCore.Sqlite": {
             "target": "Package",
             "version": "[10.0.15, )"
+          },
+          "Scalar.AspNetCore": {
+            "target": "Package",
+            "version": "[2.16.16, )"
           }
         },
         "imports": [
