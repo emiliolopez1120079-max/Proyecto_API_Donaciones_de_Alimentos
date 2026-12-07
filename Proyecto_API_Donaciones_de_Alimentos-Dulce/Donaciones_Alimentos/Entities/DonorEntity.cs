@@ -14,5 +14,6 @@ namespace API_DONACIONES.Entities
         public string? ContactNumber {get;set;}
         [Column("email")]
         public string? Email {get;set;}
+        public virtual IEnumerable<DonationEntity>? Donations { get; set; }
     }
 }
