@@ -1,0 +1,6 @@
+@Donaciones_Alimentos_HostAddress = http://localhost:5043
+
+GET {{Donaciones_Alimentos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
